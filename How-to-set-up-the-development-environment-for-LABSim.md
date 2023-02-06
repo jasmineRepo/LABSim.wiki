@@ -1,6 +1,6 @@
 # How to set up the development environment for LABSim. 
 
-Download and install the latest version of OpenJDK from https://adoptium.net/temurin/releases/?version=19 More detailed installation instructions are available at https://adoptium.net/docs/ . Make sure that the Java compiler is working and can be found on the system PATH. This can be verified by opening the command prompt (cmd in Windows search bar) and typing java -version and javac -version. Output should look like this: If not, restart the computer and try again. If still not found, go to System Properties and ensure that folder with Java is on the Path.
+Download and install the latest version of OpenJDK from https://adoptium.net/temurin/releases/?version=19 More detailed installation instructions are available at https://adoptium.net/docs/ . Make sure that the Java compiler is working and can be found on the system PATH. This can be verified by opening the command prompt (cmd in Windows search bar) and typing java -version and javac -version. If not found, restart the computer and try again. If still not found, go to System Properties and ensure that folder with Java is on the Path.
 
 Download and install an integrated development environment of choice, e.g. IntelliJ https://www.jetbrains.com/idea/ 
 Download and install GitHub Desktop from https://desktop.github.com/ or other preferred software for GitHub (optional). 
